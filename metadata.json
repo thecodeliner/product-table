@@ -1,0 +1,6 @@
+{
+  "name": "Recordbook",
+  "description": "Typed local CRUD workspace for managing structured records, custom schemas, and generating TypeScript interfaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
